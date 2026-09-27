@@ -19,7 +19,7 @@ module.exports = {
     '^(\\.{1,2}/.*)\\.js$': '$1',
   },
 
-  testRegex: '.*\\.spec\\.ts$',
+  testRegex: '.*\\.(spec|int-spec)\\.ts$',
 
   transform: {
     '^.+\\.tsx?$': [
